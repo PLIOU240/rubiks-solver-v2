@@ -1,6 +1,8 @@
 # rubiks-solver-v2
 
 [![make.fun · rubiks-cube-solver-01-run-20261129](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/PLIOU240/rubiks-solver-v2/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/PLIOU240/rubiks-solver-v2/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
 
 A 3x3x3 Rubik's Cube solver for make.fun's `rubiks-cube-solver-01-run-20261129` competition: one program, `main.ts`, reads ten scrambled cubes and writes a short move string for each, in the half-turn metric (U, U2 and U' each count one move). Every cube in the set is a 16–18 move scramble, so every cube can be solved in at most that many moves — and this solver looks for the shortest solution it can find, not just the first one.
 
